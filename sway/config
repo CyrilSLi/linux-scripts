@@ -203,6 +203,7 @@ exec playerctld daemon
 exec ulauncher --hide-window --no-window-shadow
 exec_always kill $(pgrep -f onlywindow.py)
 exec_always python /home/cyrilli/.config/sway/detect_onlywindow.py
-exec_always python /home/cyrilli/Projects/yt-localhost-iframe/yt-iframe.py
+exec_always pkill yt-iframe; python3.10 /home/cyrilli/Projects/yt-localhost-iframe/yt-iframe.py
+exec_always pkill rsshreddit; (source ~/.virtualenvs/rsshreddit/bin/activate; cd ~/Projects/rsshreddit; python main.py > /dev/null 2>&1 & disown)
 
 exec /home/cyrilli/.config/sway/startup_containers.sh
