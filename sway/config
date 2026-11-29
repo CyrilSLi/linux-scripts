@@ -60,6 +60,7 @@ bindsym $mod+Shift+q kill
 floating_modifier $mod normal
 bindsym $mod+Shift+c reload
 bindsym $mod+Shift+b exec killall -SIGUSR2 waybar
+bindsym $mod+Shift+u exec "/home/cyrilli/script/reulauncher show"
 
 bindsym $mod+Left focus left
 bindsym $mod+Down focus down
