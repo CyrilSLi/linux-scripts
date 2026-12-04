@@ -157,6 +157,7 @@ bindsym $mod+equal workspace next_number
 
     # Make the current focus fullscreen
     bindsym $mod+f fullscreen
+    bindsym $mod+Shift+f fullscreen toggle global
 
     # Toggle the current focus between tiling and floating mode
     bindsym $mod+Shift+space floating toggle

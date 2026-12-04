@@ -18,7 +18,8 @@ window = {"change": None}
 count = 0 # Debugging
 prev_logmsg = None
 ignore = [
-    "Picture-in-picture"
+    "Picture-in-picture",
+    "fullscreen_layer_shell"
 ]
 if not os.path.exists ("/tmp/custom-sway-window"):
     os.mkdir ("/tmp/custom-sway-window")
