@@ -19,7 +19,8 @@ count = 0 # Debugging
 prev_logmsg = None
 ignore = [
     "Picture-in-picture",
-    "fullscreen_layer_shell"
+    "fullscreen_layer_shell",
+    "Ulauncher - Application Launcher"
 ]
 if not os.path.exists ("/tmp/custom-sway-window"):
     os.mkdir ("/tmp/custom-sway-window")

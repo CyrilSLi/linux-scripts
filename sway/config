@@ -29,6 +29,7 @@ for_window [title="Picture-in-picture"] floating enable, sticky enable, border n
 for_window [title="Rename \\\".+\\\"$"] floating enable
 for_window [title="File Operation Progress"] floating enable
 for_window [app_id="zenity"] floating enable
+for_window [app_id="ulauncher"] border none
 for_window [app_id="_usercliapp$"] floating enable, move position center, resize set width 80ppt height 80ppt
 for_window [title="Open File"] floating enable, move position center, resize set width 80ppt height 80ppt
 for_window [title="Open Folder"] floating enable, move position center, resize set width 80ppt height 80ppt
